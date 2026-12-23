@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "nurax": {
+      "type": "http",
+      "url": "https://nurax.ai/nurax-mcp/mcp"
+    }
+  }
+}
