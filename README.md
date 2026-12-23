@@ -68,6 +68,10 @@ claude mcp add --transport http nurax https://nurax.ai/nurax-mcp/mcp
 
 Settings → Connectors → Add custom connector: название «Нюракс», URL `https://nurax.ai/nurax-mcp/mcp`.
 
+### Cline
+
+MCP Servers → Remote Servers → Add Server: название `nurax`, URL `https://nurax.ai/nurax-mcp/mcp`. При первом обращении Cline откроет браузер для OAuth-входа.
+
 ### Другие MCP-клиенты
 
 Укажите транспорт Streamable HTTP и URL `https://nurax.ai/nurax-mcp/mcp`. Клиент сам найдёт параметры авторизации по заголовку `WWW-Authenticate` и метаданным:
