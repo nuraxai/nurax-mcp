@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.nurax/nurax-mcp",
+  "title": "Nurax MCP",
+  "description": "Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.",
+  "version": "1.1.0",
+  "websiteUrl": "https://nurax.ai/nurax-mcp-app/",
+  "repository": {
+    "url": "https://github.com/nuraxai/nurax-mcp",
+    "source": "github",
+    "id": "1509102343"
+  },
+  "icons": [
+    {
+      "src": "https://nurax.ai/nurax-mcp-app/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nurax.ai/nurax-mcp/mcp"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 - **MCP-сервер:** `https://nurax.ai/nurax-mcp/mcp` (транспорт Streamable HTTP)
 - **Лендинг:** https://nurax.ai/nurax-mcp-app/
 - **Проверка доступности:** https://nurax.ai/nurax-mcp/health
+- **Официальный реестр MCP:** `ai.nurax/nurax-mcp` (версия 1.1.0, статус active)
 - **Yandex Cloud Marketplace:** карточка продукта `nurax/nurax-mcp` на модерации
 
 [English](#english)
@@ -135,6 +136,8 @@ curl -s https://nurax.ai/nurax-mcp/health
 
 Здесь публикуются документация и примеры подключения к Нюракс MCP. Исходный код сервера не публикуется: сервис предоставляется по подписке как облачный. Тексты инструментов в `docs/tools.json` получены из ответа `tools/list`.
 
+Файл `server.json` — метаданные для Official MCP Registry (имя `ai.nurax/nurax-mcp`, подтверждение домена `nurax.ai` через `/.well-known/mcp-registry-auth`).
+
 ---
 
 ## English
@@ -144,6 +147,7 @@ curl -s https://nurax.ai/nurax-mcp/health
 - **Server URL:** `https://nurax.ai/nurax-mcp/mcp` (Streamable HTTP transport)
 - **Landing page:** https://nurax.ai/nurax-mcp-app/
 - **Health check:** https://nurax.ai/nurax-mcp/health
+- **Official MCP Registry:** `ai.nurax/nurax-mcp` (version 1.1.0, active)
 - **Yandex Cloud Marketplace:** product `nurax/nurax-mcp`, under review
 
 ### Connect
